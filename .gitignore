@@ -1,0 +1,32 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+MemoryCaptures/
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+.vsconfig
+
+# Unity package cache
+.utmp/
+
+# Solution and project files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.suo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
